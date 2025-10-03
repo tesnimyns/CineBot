@@ -1,0 +1,19 @@
+# Dossiers de cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnement virtuel
+rag_env/
+
+
+# Fichiers de configuration sensibles
+.env
+
+# Base de données locale ou index Chroma
+chroma_db/
+
+# Données temporaires / générées
+data/
+content/
